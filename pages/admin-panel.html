@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel - FitFinder KSA</title>
+
+    <!-- from Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon"><img src="../imges&logo/logo-f.png"></div>
+      <span class="brand">FitFinder <span>KSA</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="special-offers.html">Special Offers</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="admin-login.html" class="admin-link"> Logout</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="page-banner">
+  <h1> Admin <span>Control Panel</span></h1>
+  <p>Manage gyms, listings, and content across FitFinder KSA</p>
+</div>
+
+<div class="admin-wrapper">
+  
+  
+  <h2 style="font-size:28px;color:var(--primary);margin-bottom:16px;">Manage Gyms</h2>
+  <div style="margin-bottom:16px;">
+    <a href="admin-add.html" class="btn btn-primary" style="font-size:14px;padding:10px 20px;">+ Add New Gym</a>
+  </div>
+
+  <table class="admin-table">
+    <thead>
+      <tr>
+        <th>Photo</th>
+        <th>Gym Name</th>
+        <th>City</th>
+        <th>Description</th>
+        <th>Rating</th>
+        <th>Manage</th>
+      </tr>
+    </thead>
+    <tbody>
+
+      <tr>
+         <!--https://www.bodymastersksa.com/en/club/5aba6eca-141a-ec11-b6e5-6045bd8d2381/tbok-->
+        <td><img src="../imges&logo/Body-masters.jpg" alt="BodyMaster" style="width:60px;height:44px;object-fit:cover;border-radius:6px;" /></td>
+        <td><strong>BodyMaster Fitness</strong></td>
+        <td>Riyadh</td>
+        <td>Fully equipped modern gym with strength training and cardio machines.</td>
+        <td><span style="color:var(--accent2);">        
+          
+          <!-- from Font Awesome -->
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+
+  </span> 5.0</td>
+        <td class="action-btns">
+          <a href="admin-edit.html" class="btn-edit"> Edit</a>
+          <a href="admin-delete.html" class="btn-delete" style="display:inline-block;text-decoration:none;"> Delete</a>
+        </td>
+      </tr>
+
+
+      <tr>
+        
+        <!--https://www.fitnesstime.com.sa/ar-sa/gym-brands/fitness-time-->
+        <td><img src="../imges&logo/Fitness-time.jpg" alt="Fitness Time" style="width:60px;height:44px;object-fit:cover;border-radius:6px;" /></td>
+        <td><strong>Fitness Time</strong></td>
+        <td>Jeddah</td>
+        <td>Top-tier fitness with world-class gear and expert coaching in Jeddah. Built for results.</td>
+      
+        <td><span style="color:var(--accent2);"> 
+            <!-- from Font Awesome -->
+               
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i> 
+    
+  </span> 
+  </span> 5.0</td>
+
+        <td class="action-btns">
+          <a href="admin-edit.html" class="btn-edit"> Edit</a>
+          <a href="admin-delete.html" class="btn-delete" style="display:inline-block;text-decoration:none;"> Delete</a>
+        </td>
+      </tr>
+
+
+      <tr>
+                <!--https://ar.timeoutriyadh.com/sportandoutdoor/%D9%86%D9%88%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D9%8A%D9%88%D8%BA%D8%A7-%D8%A7%D9%84%D9%87%D9%88%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-->
+        <td><img src="../imges&logo/pure-Yyoga.jpg" alt="Pure Yoga" style="width:60px;height:44px;object-fit:cover;border-radius:6px;" /></td>
+        <td><strong>Pure Yoga</strong></td>
+        <td>Riyadh</td>
+        <td>Your serene escape in Riyadh for mindfulness and strength. 
+            Expert-led yoga for all levels.</td>
+
+        <td><span style="color:var(--accent2);">
+          
+          <!-- from Font Awesome -->
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+  </span> 4.8</td>
+        <td class="action-btns">
+          <a href="admin-edit.html" class="btn-edit"> Edit</a>
+          <a href="admin-delete.html" class="btn-delete" style="display:inline-block;text-decoration:none;"> Delete</a>
+        </td>
+      </tr>
+
+
+      <tr>
+                <!--https://www.zawya.com/en/press-release/companies-news/puregym-to-expand-across-saudi-arabia-opening-its-first-three-gyms-in-jeddah-rk12w1ku-->
+        <td><img src="../imges&logo/puregymksa.webp" alt="Pure gym<" style="width:60px;height:44px;object-fit:cover;border-radius:6px;" /></td>
+        <td><strong>Pure gym</strong></td>
+        <td>Dammam</td>
+        <td>High-quality fitness, 24/7 access, and affordable prices. No contracts, just results. Start training today!</td>
+        <td><span style="color:var(--accent2);">
+        <!-- from Font Awesome -->
+     <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="far fa-star"></i>
+  </span> 4.5</td>
+        <td class="action-btns">
+          <a href="admin-edit.html" class="btn-edit"> Edit</a>
+          <a href="admin-delete.html" class="btn-delete" style="display:inline-block;text-decoration:none;"> Delete</a>
+        </td>
+      </tr>
+
+
+      <tr>
+         <!--https://emdadatalatta.net/project/b-fit/-->
+        <td><img src="../imges&logo/b_fit.webp" alt="B_FIT" style="width:60px;height:44px;object-fit:cover;border-radius:6px;" /></td>
+        <td><strong>B_FIT</strong></td>
+        <td>Jeddah</td>
+        <td>A high-tech fitness experience featuring world-class equipment and a premium vibe. </td>
+        <td><span style="color:var(--accent2);">
+            <!-- from Font Awesome -->
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+  </span> 4.9</td>
+        <td class="action-btns">
+          <a href="admin-edit.html" class="btn-edit"> Edit</a>
+          <a href="admin-delete.html" class="btn-delete" style="display:inline-block;text-decoration:none;"> Delete</a>
+        </td>
+      </tr>
+
+
+      <tr>
+         <!--https://sa.linkedin.com/in/faris-almalki-7b16841b4-->
+        <td><img src="../imges&logo/GYm_TT.jpg" alt="Gym Tech" style="width:60px;height:44px;object-fit:cover;border-radius:6px;" /></td>
+        <td><strong>Gym Tech</strong></td>
+        <td>Riyadh</td>
+        <td>High-tech equipment and professional coaching in Riyadh. Built for serious training and real progress.</td>
+        <td><span style="color:var(--accent2);">
+              <!-- from Font Awesome -->
+      <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="far fa-star"></i>
+        </span> 4.3</td>
+        <td class="action-btns">
+          <a href="admin-edit.html" class="btn-edit"> Edit</a>
+          <a href="admin-delete.html" class="btn-delete" style="display:inline-block;text-decoration:none;"> Delete</a>
+        </td>
+      </tr>
+     
+    
+    </tbody>
+  </table>
+
+</div>
+
+<footer>
+  <p>© 2026 <span>FitFinder KSA</span>. All rights reserved. | IT1390 Web Systems Project — Al Imam Mohammad Ibn Saud Islamic University</p>
+</footer>
+
+</body>
+</html>

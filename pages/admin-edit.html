@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edit Gym - FitFinder KSA Admin</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><div class="logo-icon"><img src="../imges&logo/logo-f.png"></div><span class="brand">FitFinder <span>KSA</span></span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="special-offers.html">Special Offers</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="admin-login.html" class="admin-link">Logout</a></li>
+    </ul>
+  </div>
+</nav>
+<div class="page-banner"><h1> Edit <span>Gym Information</span></h1><p>Update the details of an existing gym listing</p></div>
+<div class="admin-wrapper">
+  <div style="margin-bottom:16px;"><a href="admin-panel.html" style="color:var(--accent);font-weight:700;font-size:14px;"><- Back to Admin Panel</a></div>
+  <div style="background:var(--card-bg);border-radius:var(--radius);padding:36px;box-shadow:var(--shadow);">
+    <h2 style="font-size:24px;color:var(--primary);margin-bottom:20px;">Edit: BodyMaster Fitness</h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+      <div class="form-group"><label>Gym Name *</label><input type="text" name="gym_name" value="BodyMaster Fitness" /></div>
+      <div class="form-group"><label>City *</label>
+        <select name="city">
+          <option selected>Riyadh</option><option>Jeddah</option><option>Dammam</option>
+          <option>Al-Khobar</option><option>Mecca</option><option>Medina</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-group"><label>Gym Description *</label><textarea name="description">Fully equipped modern gym with a focus on strength training and cardio machines. Located in Riyadh's Al-Olaya district.</textarea></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+      <div class="form-group"><label>Location / Address</label><input type="text" name="location" value="Al-Olaya District, Riyadh" /></div>
+      <div class="form-group"><label>Phone Number</label><input type="text" name="phone" value="+966 11 234 5678" /></div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+      <div class="form-group"><label>Monthly Price (SAR)</label><input type="number" name="price" value="300" /></div>
+      <div class="form-group"><label>Working Hours</label><input type="text" name="hours" value="5:00 AM – 12:00 AM" /></div>
+    </div>
+    <div class="form-group"><label>Replace Logo / Photo (optional)</label><input type="file" name="logo" accept="image/*" style="padding:10px;" /></div>
+    <div style="display:flex;gap:14px;margin-top:8px;">
+      <a href="admin-panel.html" class="btn btn-primary" style="font-size:15px;padding:13px 32px;"> Save Changes</a>
+      <a href="admin-panel.html" class="btn btn-outline" style="font-size:15px;padding:13px 28px;">Cancel</a>
+    </div>
+  </div>
+</div>
+<footer><p>© 2026 <span>FitFinder KSA</span>. All rights reserved. | IT1390 Web Systems Project — Al Imam Mohammad Ibn Saud Islamic University</p></footer>
+</body>
+</html>
